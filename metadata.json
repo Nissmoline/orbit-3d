@@ -1,0 +1,5 @@
+{
+  "name": "Orbit 3D",
+  "description": "An immersive, AI-powered 3D carousel experience. Generate themed content cards arranged in a spatial rotating cylinder using Gemini 2.5 Flash and Framer Motion.",
+  "requestFramePermissions": []
+}
